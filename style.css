@@ -1,0 +1,132 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BODY - gradient background like picture */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1d1f33, #2a2d45, #3b3e5a);
+}
+
+/* Card - mobile UI glassmorphism */
+.container {
+  width: 340px;
+  padding: 95px 25px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.45);
+  border: 1px solid rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  color: #fff;
+}
+
+/* Heading */
+h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Display inside neon circular ring */
+.display {
+  margin-bottom: 55px;
+  position: relative;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  margin-left: auto;
+  margin-right: auto;
+
+  background: conic-gradient(#6366f1 0%, #4338ca 40%, rgba(255,255,255,0.1) 0%);
+  padding: 18px;
+}
+
+/* Inner black circle */
+.display h3 {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: radial-gradient(circle, #0f1120, #15172b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 2.5rem;
+  letter-spacing: 3px;
+  color: #e0e7ff;
+  font-family: "Courier New", monospace;
+  box-shadow: inset 0 0 30px rgba(0,0,0,0.5);
+}
+
+/* Buttons section */
+.buttons {
+  display: flex;
+  justify-content:space-between;
+  margin-top: 40px;
+  gap: 10px;
+}
+
+/* Buttons - circular glass style */
+button {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(8px);
+  color: #fff;
+
+  transition: 0.25s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+}
+
+/* Start - gradient */
+.start {
+  background: linear-gradient(135deg, #4ade80, #16a34a);
+}
+
+/* Stop - gradient */
+.stop {
+  background: linear-gradient(135deg, #f87171, #dc2626);
+}
+
+/* Reset - gradient */
+.reset {
+  background: linear-gradient(135deg, #60a5fa, #2563eb);
+}
+
+button:hover {
+  transform: scale(1.08);
+  opacity: 0.95;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 92%;
+    padding: 30px 20px;
+  }
+  button {
+    width: 75px;
+    height: 75px;
+  }
+}

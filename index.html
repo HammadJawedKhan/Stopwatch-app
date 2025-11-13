@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Stopwatch</h1>
+      <div class="display">
+        <h3 id="display">00:00:00</h3>
+
+        <div class="buttons">
+          <button id="start" class="start" onclick="startTime()">Start</button>
+          <button id="stop" class="stop" onclick="stopTimer()">Stop</button>
+          <button id="reset" class="reset" onclick="resetTimer()">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Link to JS file -->
+    <script src="app.js"></script>
+  </body>
+</html>
